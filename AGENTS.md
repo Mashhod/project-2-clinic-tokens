@@ -25,6 +25,7 @@
 
 ## My rules (add 3 to 5 of your own)
 Write rules about HOW AI should work, not new features.
--
--
--
+- Make the smallest change that satisfies the current task; don’t refactor unrelated code.
+- fter each task, report what changed, which rule it covers, and how to verify it.
+- Don’t add features/flows beyond the brief/spec; confirm before adding anything extra.
+- When a rule/edge case is unclear, ask first and record the answer in spec.md before coding.
